@@ -31,7 +31,7 @@ openssl genrsa -out external-key-1.pem 3072
 openssl genrsa -out external-key-2.pem 3072
 ```
 
-* apply both private keys on each unit, shared internal key will be allied only on juju leader
+* apply both private keys on each unit, shared internal key will be applied only on juju leader
 
 ```
 juju run-action mongodb/0 set-tls-private-key "external-key=$(base64 -w0 external-key-0.pem)"  "internal-key=$(base64 -w0 internal-key.pem)"  --wait

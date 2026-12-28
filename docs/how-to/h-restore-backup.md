@@ -1,4 +1,4 @@
-This is a How-To for performing a basic restore. To restore a backup that was made from the a *different* cluster, (i.e. cluster migration via restore), please reference the [Cluster Migration via Restore How-To](/t/cluster-migration-via-restore/8835):
+This is a How-To for performing a basic restore. To restore a backup that was made from a *different* cluster, (i.e. cluster migration via restore), please reference the [Cluster Migration via Restore How-To](/t/cluster-migration-via-restore/8835):
 
 Restoring from a backup requires that you:
 - [Have a replica set with at least three-nodes deployed](/t/charmed-mongodb-tutorial-managing-units/8620)

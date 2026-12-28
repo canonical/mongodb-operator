@@ -2,7 +2,7 @@
 
 This is part of the [Charmed MongoDB Tutorial](/t/charmed-mongodb-tutorial/8061). Please refer to this page for more information and the overview of the content. 
 
-## Transcript Layer Security (TLS)
+## Transport Layer Security (TLS)
 [TLS](https://en.wikipedia.org/wiki/Transport_Layer_Security) is used to encrypt data exchanged between two applications; it secures data transmitted over the network. Typically, enabling TLS within a highly available database, and between a highly available database and client/server applications, requires domain-specific knowledge and a high level of expertise. Fortunately, the domain-specific knowledge has been encoded into Charmed MongoDB. This means enabling TLS on Charmed MongoDB is readily available and requires minimal effort on your end.
 
 Again, relations come in handy here as TLS is enabled via relations; i.e. by relating Charmed MongoDB to the [TLS Certificates Charm](https://charmhub.io/tls-certificates-operator). The TLS Certificates Charm centralises TLS certificate management in a consistent manner and handles providing, requesting, and renewing TLS certificates.
@@ -14,7 +14,7 @@ Before enabling TLS on Charmed MongoDB we must first deploy the `TLS-certificate
 juju deploy tls-certificates-operator --channel=edge
 ```
 
-Wait until the `tls-certificates-operator` is ready to be configured. When it is ready to be configured `juju status --watch 1s`. Will show:
+Wait until the `tls-certificates-operator` is ready to be configured. When it is ready to be configured `juju status --watch 1s` will show:
 ```
 Model     Controller  Cloud/Region         Version  SLA          Timestamp
 tutorial  overlord    localhost/localhost  2.9.37   unsupported  09:24:12Z
@@ -74,7 +74,7 @@ Now you should be back in the host of Charmed MongoDB (`mongodb/0`). To exit thi
 ```shell
 exit
 ```
-You should now be shell you started in where you can interact with Juju and LXD.
+You should now be back in the shell you started in where you can interact with Juju and LXD.
 
 ### Disable TLS
 To disable TLS unrelate the two applications:

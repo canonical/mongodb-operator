@@ -185,7 +185,7 @@ Now you should be back in the host of Charmed MongoDB (`mongodb/0`). To exit thi
 ```shell
 exit
 ```
-You should now be shell you started in where you can interact with Juju and LXD.
+You should now be back in the shell you started in where you can interact with Juju and LXD.
 
 ### Remove replicas
 Removing a unit from the application, scales the replicas down. Before we scale down the replicas, list all the units with `juju status`, here you will see three units `mongodb/0`, `mongodb/1`, and `mongodb/2`. Each of these units hosts a MongoDB replica. To remove the replica hosted on the unit `mongodb/2` enter:
