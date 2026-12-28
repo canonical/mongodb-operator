@@ -47,7 +47,7 @@ unit-mongodb-0:
 ```
 The admin password is under the result: `password`. It should be different from your previous password.
 
-*Note when you change the admin password you will also need to update the admin password the in MongoDB URI; as the old password will no longer be valid.* Update the DB password used in the URI and update the URI:
+*Note when you change the admin password you will also need to update the admin password in the MongoDB URI; as the old password will no longer be valid.* Update the DB password used in the URI and update the URI:
 ```shell
 export DB_PASSWORD=$(juju run-action mongodb/leader get-password --wait | grep password|  awk '{print $2}')
 export URI=mongodb://$DB_USERNAME:$DB_PASSWORD@$HOST_IP/$DB_NAME?replicaSet=$REPL_SET_NAME

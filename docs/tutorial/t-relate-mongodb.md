@@ -111,7 +111,7 @@ Now you should be back in the host of Charmed MongoDB (`mongodb/0`). To exit thi
 ```shell
 exit
 ```
-You should now be shell you started in where you can interact with Juju and LXD.
+You should now be back in the shell you started in where you can interact with Juju and LXD.
 
 ### Remove the user
 To remove the user, remove the relation. Removing the relation automatically removes the user that was created when the relation was created. Enter the following to remove the relation:
@@ -142,13 +142,13 @@ Now you should be back in the host of Charmed MongoDB (`mongodb/0`). To exit thi
 ```shell
 exit
 ```
-You should now be shell you started in where you can interact with Juju and LXD.
+You should now be back in the shell you started in where you can interact with Juju and LXD.
 
-If you wanted to recreate this user all you would need to do is relate the the two applications again:
+If you wanted to recreate this user all you would need to do is relate the two applications again:
 ```shell
 juju relate data-integrator mongodb
 ```
-Re-relating generates a new password for this user, and therefore a new URI you can see the new URI with:
+Re-relating generates a new password for this user, and therefore a new URI. You can see the new URI with:
 ```shell
 juju run-action data-integrator/leader get-credentials --wait
 ```
